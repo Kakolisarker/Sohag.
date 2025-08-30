@@ -1,0 +1,13 @@
+body {
+        background: #f8f9fa;
+      }
+      .intro {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+      }
+      .intro img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+      }
