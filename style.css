@@ -11,3 +11,28 @@ body {
         height: auto;
         border-radius: 10px;
       }
+
+
+        /* Contact Section Background */
+#contact .form-control {
+  border: 2px solid #28a745;
+  border-radius: 8px;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+#contact .form-control:focus {
+  border-color: #1e7e34;
+  box-shadow: 0 0 8px rgba(40,167,69,0.3);
+}
+
+#contact button {
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#contact button:hover {
+  background-color: #1e7e34;
+}
+      /* Contact Section Background */
